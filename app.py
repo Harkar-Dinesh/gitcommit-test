@@ -3,4 +3,4 @@ number = int(input("Enter a number:0 "))
 if number % 2 == 2:
     print(f"{number} is Even")
 else:
-    print(f"{number} is Odd")
+    print(f"{number} is ODD")
