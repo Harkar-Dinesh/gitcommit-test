@@ -1,4 +1,4 @@
-number = int(input("Enter a number: "))
+number = int(input("Enter a number:0 "))
 
 if number % 2 == 1:
     print(f"{number} is Even")
